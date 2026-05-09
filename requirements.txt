@@ -1,0 +1,8 @@
+streamlit
+openai
+google-generativeai
+streamlit-paste-button
+Pillow
+python-dotenv
+requests
+pymupdf
